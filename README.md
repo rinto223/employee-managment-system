@@ -33,6 +33,28 @@ Project File
 
 * employee_management.sql
 
-Author
+## Features
+
+- Add Employee Details
+- View Employee Records
+- Manage Departments
+- Update Employee Salary
+- Employee Management Dashboard
+
+## Project Structure
+
+- app.py - Backend
+- index.html - Frontend
+- employee_management.sql - Database
+
+## How to Run
+
+1. Install Python.
+2. Install Flask and MySQL Connector.
+3. Configure MySQL database.
+4. Run app.py.
+5. Open the application in your browser.
+
+## Author
 
 Rinto
