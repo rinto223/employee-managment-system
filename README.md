@@ -58,3 +58,14 @@ Project File
 ## Author
 
 Rinto
+
+## Dashboard Screenshots
+
+### Main Dashboard
+![Dashboard](Screenshot%202026-12-05%20184908.png)
+
+### Employee Management
+![Employee Management](Screenshot%202026-12-05%20184937.png)
+
+### Employee Records
+![Employee Records](Screenshot%202026-12-05%20184950.png)
